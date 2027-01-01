@@ -1,0 +1,9 @@
+node_modules
+.next
+.vercel
+.env
+.env.*
+.playwright-mcp
+reports
+.claude
+UI_UX_ANALYSIS.md
